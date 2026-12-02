@@ -3,6 +3,7 @@
  */
 package com.mycompany.biblioteca;
 
+import telas.TelaMenu;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
@@ -64,7 +65,7 @@ public class Biblioteca {
         // Inicializa a interface gráfica na Thread do Swing
         java.awt.EventQueue.invokeLater(new Runnable() {
             public void run() {
-                new TelaBiblioteca();
+                new TelaMenu();
             }
         });
     }
